@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pretab
-  version: 1.0.0
+  version: "1.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/OpenTabular/PreTab/archive/v${{ version }}.tar.gz
-  sha256: e8a515f9334f75d61e8bdf755b73ad8ffad7f5000edcfb072c3f7440c4d83f02
+  sha256: 30c35afe3be0a40ed5c34c1b01d01d837ec89b9433431eaefcf91d62db871ea5
 
 build:
   number: 0
